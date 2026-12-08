@@ -10,7 +10,7 @@ function AppComponent() {
   const { theme, toggleTheme } = useTheme();
 
   return (
-    <div className="flex min-h-screen flex-col bg-white text-center dark:bg-gray-700">
+    <div className="flex min-h-screen flex-col bg-white text-center dark:bg-gray-700" data-transformed="true">
       <nav className="flex h-16 items-center justify-end px-4">
         <button
           type="button"
