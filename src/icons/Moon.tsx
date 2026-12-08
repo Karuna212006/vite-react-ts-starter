@@ -6,7 +6,7 @@ export function MoonIconComponent() {
       fill="none"
       viewBox="0 0 24 24"
       stroke="currentColor"
-      aria-hidden="true"
+      aria-hidden="true" data-transformed="true"
     >
       <path
         strokeLinecap="round"
